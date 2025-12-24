@@ -1,0 +1,7 @@
+{
+  "name": "SST-Auditoria IA",
+  "description": "Ferramenta de inspeção de Segurança do Trabalho que utiliza IA para analisar fotos de ambientes, identificar riscos e verificar conformidade com as NRs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
